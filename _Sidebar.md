@@ -1,0 +1,1 @@
+![data-Structrue-Image](https://static.javatpoint.com/ds/images/ds-introduction2.png)
